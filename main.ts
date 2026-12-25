@@ -3,14 +3,18 @@ import * as path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ENTRY = "My cat didn't just sit on my shoes — she tucked her paws in, sighed, and downgraded my meeting to a rumor.";
+const EXPECTED_CHARS = 106;
 
 function validate(entry: string): void {
   const chars = [...entry];
   if (chars.length < 1 || chars.length > 159) {
     throw new Error("Entry must be between 1 and 159 characters.");
   }
-  if (entry.trim().length === 0) {
-    throw new Error("Entry must not be whitespace only.");
+  if (chars.length !== EXPECTED_CHARS) {
+    throw new Error("Entry must be exactly " + EXPECTED_CHARS + " characters.");
+  }
+  if (entry.trim().length === 0 || entry.trim() !== entry) {
+    throw new Error("Entry must not be whitespace only or padded.");
   }
   for (const ch of chars) {
     const n = ch.codePointAt(0) as number;
