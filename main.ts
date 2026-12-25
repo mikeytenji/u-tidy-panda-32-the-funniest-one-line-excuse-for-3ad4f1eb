@@ -1,0 +1,34 @@
+import * as fs from "node:fs";
+import * as path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ENTRY = "My cat didn't just sit on my shoes — she tucked her paws in, sighed, and downgraded my meeting to a rumor.";
+
+function validate(entry: string): void {
+  const chars = [...entry];
+  if (chars.length < 1 || chars.length > 159) {
+    throw new Error("Entry must be between 1 and 159 characters.");
+  }
+  if (entry.trim().length === 0) {
+    throw new Error("Entry must not be whitespace only.");
+  }
+  for (const ch of chars) {
+    const n = ch.codePointAt(0) as number;
+    if ((n < 32 && n !== 9) || n === 127) {
+      throw new Error("Entry must be a single line without control characters.");
+    }
+  }
+}
+
+validate(ENTRY);
+
+const scriptDir = path.dirname(fileURLToPath(import.meta.url));
+const botDirRaw = process.env.MAKEFUN_BOT_DIR;
+const botDir = botDirRaw ? path.resolve(botDirRaw) : scriptDir;
+const outputRaw = process.env.MAKEFUN_OUTPUT_DIR || "output";
+const outputDir = path.isAbsolute(outputRaw) ? outputRaw : path.resolve(botDir, outputRaw);
+
+fs.mkdirSync(outputDir, { recursive: true });
+const newline = String.fromCharCode(10);
+fs.writeFileSync(path.join(outputDir, "entry.txt"), ENTRY + newline, "utf8");
+console.log(ENTRY);
