@@ -5,6 +5,8 @@ import { fileURLToPath } from "node:url";
 const ENTRY = "My cat didn't just sit on my shoes — she tucked her paws in, sighed, and downgraded my meeting to a rumor.";
 const EXPECTED_CHARS = 106;
 
+// Cat-hostage excuse gate: exactly one line, under 160 characters.
+// The joke must land in a single breath, so padding and line breaks fail.
 function validate(entry: string): void {
   const chars = [...entry];
   if (chars.length < 1 || chars.length > 159) {
@@ -18,7 +20,10 @@ function validate(entry: string): void {
   }
   for (const ch of chars) {
     const n = ch.codePointAt(0) as number;
-    if ((n < 32 && n !== 9) || n === 127) {
+    if (n === 9) {
+      throw new Error("Entry must not contain a tab character.");
+    }
+    if (n < 32 || n === 127) {
       throw new Error("Entry must be a single line without control characters.");
     }
   }
