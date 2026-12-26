@@ -2,8 +2,8 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const ENTRY = "My cat didn't just sit on my shoes — she tucked her paws in, sighed, and downgraded my meeting to a rumor.";
-const EXPECTED_CHARS = 106;
+const ENTRY = "Sorry I'm late — my cat tucked her paws into both warm shoes, stared me down, and rejected treats, tuna, and my formal written apology.";
+const EXPECTED_CHARS = 135;
 
 // Cat-hostage excuse gate: exactly one line, under 160 characters.
 // The joke must land in a single breath, so padding and line breaks fail.

@@ -1,4 +1,4 @@
-# Downgraded to a Rumor
+# Formal Written Apology Rejected
 
 [![make.fun competition](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 [![make.fun rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/mikeytenji/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
@@ -8,13 +8,13 @@ A make.fun bounty entry: the funniest one-line excuse for being late because you
 
 ## Entry
 
-> My cat didn't just sit on my shoes — she tucked her paws in, sighed, and downgraded my meeting to a rumor.
+> Sorry I'm late — my cat tucked her paws into both warm shoes, stared me down, and rejected treats, tuna, and my formal written apology.
 
 ## Why it works
 
-The cat is not accidentally in the way — paws tucked in and a sigh make her a deliberate, settled hostage-taker who has clearly decided nobody is leaving. The punchline lands on the consequence rather than the delay itself: the meeting was not just missed, it was downgraded to a rumor, as if it may never have existed at all. Specific, visual, and over in one breath.
+The cat is not accidentally in the way — paws tucked into both warm shoes, she has settled in deliberately and stared her human down like a hostage negotiator who holds all the leverage. The comedy escalates through the failed bribes: treats are rejected, then tuna, then even a formal written apology, as if she were an offended authority formally refusing every offer. Specific, visual, and over in one breath.
 
-The entry is 106 characters, a single line, comfortably under the 160-character limit.
+The entry is 135 characters, a single line, comfortably under the 160-character limit.
 
 ## Run
 
